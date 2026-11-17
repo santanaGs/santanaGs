@@ -8,7 +8,7 @@ Desenvolvedor de aplicações **Web e Mobile**, com foco no ecossistema **JavaSc
 
 ## 🎯 Foco atual
 
-- ☕ **Estudando back-end com Java e Spring Boot**
+- 🤖 **Estudando IA aplicada: Agents, RAG, MCP, LangGraph e LangChain**
 - 📱 Evoluindo como desenvolvedor Full Stack em projetos Web e Mobile
 
 ---
@@ -37,7 +37,17 @@ Desenvolvedor de aplicações **Web e Mobile**, com foco no ecossistema **JavaSc
   <img alt="MySQL" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
 </p>
 
-> ☕ Java e Spring Boot: em estudo.
+**IA e LLMs**
+
+<p>
+  <img src="https://img.shields.io/badge/AI_Agents-%23412991?style=for-the-badge&logo=probot&logoColor=white">
+  <img src="https://img.shields.io/badge/RAG-%23FF6F00?style=for-the-badge&logo=databricks&logoColor=white">
+  <img src="https://img.shields.io/badge/MCP-%23000000?style=for-the-badge&logo=anthropic&logoColor=white">
+  <img src="https://img.shields.io/badge/LangChain-%231C3C3C?style=for-the-badge&logo=langchain&logoColor=white">
+  <img src="https://img.shields.io/badge/LangGraph-%231C3C3C?style=for-the-badge&logo=langgraph&logoColor=white">
+</p>
+
+> 🤖 Agents, RAG, MCP, LangGraph e LangChain: em estudo.
 
 ---
 
