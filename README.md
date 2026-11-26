@@ -1,8 +1,8 @@
 # 👋 Olá, eu sou Gabriel Santana
 
-### Desenvolvedor Full Stack | React Native | React | TypeScript
+### Mobile Developer Pleno @ Catho | React Native · Expo · TypeScript
 
-Desenvolvedor de aplicações **Web e Mobile**, com foco no ecossistema **JavaScript/TypeScript**. Atuo com **React, React Native, Expo, Next.js, Node.js, PHP e Laravel**, além de APIs REST, bancos de dados, bibliotecas NPM e Design Systems.
+Atuo na migração do app da **Catho** (mais de 1 milhão de usuários Android) para **React Native com Expo**. Desenvolvedor de aplicações **Web e Mobile**, com foco no ecossistema **JavaScript/TypeScript**. Trabalho com **React, React Native, Expo, Next.js, Node.js, PHP e Laravel**, além de APIs REST, bancos de dados, bibliotecas NPM e Design Systems.
 
 ---
 
