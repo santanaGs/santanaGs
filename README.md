@@ -91,7 +91,7 @@ Estudando segurança da informação pelo **TryHackMe**, com foco em:
 ## 📫 Contato
 
 <p>
-  <a href="https://www.linkedin.com/in/gabriel-santos-santana-4422a524a" target="_blank">
+  <a href="https://www.linkedin.com/in/gabriel-santana-mobile-dev" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
   <a href="mailto:gabrielsantana2267@gmail.com">
